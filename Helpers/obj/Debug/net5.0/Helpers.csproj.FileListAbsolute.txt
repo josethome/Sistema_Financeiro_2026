@@ -1,0 +1,12 @@
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\bin\Debug\net5.0\Helpers.deps.json
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\bin\Debug\net5.0\Helpers.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\bin\Debug\net5.0\ref\Helpers.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\bin\Debug\net5.0\Helpers.pdb
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.csproj.AssemblyReference.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.GeneratedMSBuildEditorConfig.editorconfig
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.AssemblyInfoInputs.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.AssemblyInfo.cs
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.csproj.CoreCompileInputs.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\ref\Helpers.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Helpers\obj\Debug\net5.0\Helpers.pdb

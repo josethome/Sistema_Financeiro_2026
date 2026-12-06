@@ -1,0 +1,12 @@
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\bin\Debug\net5.0\Infra.deps.json
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\bin\Debug\net5.0\Infra.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\bin\Debug\net5.0\ref\Infra.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\bin\Debug\net5.0\Infra.pdb
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.csproj.AssemblyReference.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.AssemblyInfoInputs.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.AssemblyInfo.cs
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.csproj.CoreCompileInputs.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\ref\Infra.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Infra\obj\Debug\net5.0\Infra.pdb

@@ -27,3 +27,7 @@ G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Fina
 G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\obj\Debug\net5.0\ref\WebApi.dll
 G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\obj\Debug\net5.0\WebApi.pdb
 G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\obj\Debug\net5.0\WebApi.genruntimeconfig.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\bin\Debug\net5.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\WebApi\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
