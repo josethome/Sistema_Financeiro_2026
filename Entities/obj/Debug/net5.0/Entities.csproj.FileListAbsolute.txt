@@ -1,0 +1,12 @@
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\bin\Debug\net5.0\Entities.deps.json
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\bin\Debug\net5.0\Entities.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\bin\Debug\net5.0\ref\Entities.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\bin\Debug\net5.0\Entities.pdb
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.csproj.AssemblyReference.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.AssemblyInfoInputs.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.AssemblyInfo.cs
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.csproj.CoreCompileInputs.cache
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\ref\Entities.dll
+G:\Meu Drive\Sistema Ecommerce - Valdir Ferreira\Sistema Financeiro\Sistema_Financeiro\Entities\obj\Debug\net5.0\Entities.pdb
